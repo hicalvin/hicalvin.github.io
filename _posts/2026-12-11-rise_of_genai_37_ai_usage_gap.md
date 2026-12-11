@@ -1,8 +1,9 @@
 ---
 layout: post
-title: "我为什么想让身边的人用上 AI"
+title: "生成式AI的崛起37：我为什么想让身边的人用上 AI"
 date: 2026-12-11
 category: tech
+redirect_from: /tech/2026/12/why-i-want-people-around-me-to-use-ai/
 ---
 
 ![Cai Fang 摄影作品](https://images.unsplash.com/photo-1796892335524-476440732705?q=80&w=1839&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)

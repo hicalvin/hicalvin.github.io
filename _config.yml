@@ -80,6 +80,7 @@ theme_mode: dual
 
 plugins:
   - jemoji
+  - jekyll-redirect-from
 
 # boolean type, global switch for ToC in posts.
 toc: true
