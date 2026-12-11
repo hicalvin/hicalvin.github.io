@@ -5,6 +5,10 @@ date: 2026-11-10
 category: life
 ---
 
+![绿色背景上的水果和蔬菜](https://images.unsplash.com/photo-1535914254981-b5012eebbd15?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)
+
+-- by *[Vitalii Pavlyshynets](https://unsplash.com/@fishmac) in [Unsplash](https://unsplash.com/photos/assorted-fruits-and-vegetables-on-green-surface-kcRFW-Hje8Y)*
+
 戴上血糖仪以后，我做的第一件值得记录的事，是第二天中午去菊英面馆吃了一顿拌川。
 
 又是面，又是油。我知道这一顿下去，血糖大概不会安安静静地待着。果然，读数从四点几到了六七左右。事情照我预料的发生了。我吃了一碗面，设备替我证实了一件我在吃面以前就知道的事。
