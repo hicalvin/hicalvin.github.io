@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "血糖升了上去，见识没有"
+title: "戴了两周血糖仪，我看见了早就知道的事"
 date: 2026-11-10
 category: life
 ---
