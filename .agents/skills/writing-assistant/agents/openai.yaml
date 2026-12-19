@@ -1,0 +1,7 @@
+interface:
+  display_name: "Writing Assistant"
+  short_description: "Interview Calvin and develop reflections and Blog drafts."
+  default_prompt: "Use $writing-assistant to interview Calvin and develop the writing task."
+
+policy:
+  allow_implicit_invocation: true
